@@ -1,0 +1,1 @@
+# capturador6.0
